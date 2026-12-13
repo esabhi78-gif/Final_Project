@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+pytest
+# real-model runs only (Colab already has torch):
+# torch transformers accelerate bitsandbytes
