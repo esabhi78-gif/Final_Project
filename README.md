@@ -6,13 +6,13 @@ See `PROGRESS.md` for what is done and what is not.
 
 ## Layout
 
-    finprobe/skills.py     problem generators and exact solvers (5 skills, levels 1-5)
-    finprobe/checker.py    pulls the final number from a reply, labels it correct / wrong: <mistake> / unparseable
-    finprobe/store.py      one JSON line per answer; makes every run resumable
-    finprobe/backends.py   HFBackend: loads a real model in 16-bit or 4-bit (NOT yet run on a GPU)
-    finprobe/run.py        runs one model and precision over a grid of problems and logs speed and memory
-    finprobe/report.py     builds the HTML dashboard from a results file
-    finprobe/demo.py       small terminal helper for live demos
+    Project/skills.py     problem generators and exact solvers (5 skills, levels 1-5)
+    Project/checker.py    pulls the final number from a reply, labels it correct / wrong: <mistake> / unparseable
+    Project/store.py      one JSON line per answer; makes every run resumable
+    Project/backends.py   HFBackend: loads a real model in 16-bit or 4-bit (NOT yet run on a GPU)
+    Project/run.py        runs one model and precision over a grid of problems and logs speed and memory
+    Project/report.py     builds the HTML dashboard from a results file
+    Project/demo.py       small terminal helper for live demos
     tests/                 45 tests; tests/fakes.py holds test doubles used ONLY by the tests
     notebooks/colab_runs.ipynb   Colab runner (T4)
     results/               your real results go here (git-ignored)
@@ -26,9 +26,9 @@ See `PROGRESS.md` for what is done and what is not.
 ## Run a real model (GPU: Colab T4, or your own GPU)
 
     pip install torch transformers accelerate bitsandbytes          # Colab already has torch
-    python -m finprobe.run --model Qwen/Qwen3.5-0.8B --name Qwen3.5-0.8B --precision 4bit \
+    python -m Project.run --model Qwen/Qwen3.5-0.8B --name Qwen3.5-0.8B --precision 4bit \
         --levels 1 3 5 --per-cell 1 --samples 3 --out results/results.jsonl
-    python -m finprobe.report --results results/results.jsonl --out results/dashboard.html
+    python -m Project.report --results results/results.jsonl --out results/dashboard.html
 
 Verify each model ID on Hugging Face first. Use identical settings for every model and precision.
 Each run appends to `results/runs.jsonl` the speed, peak memory, versions and settings.

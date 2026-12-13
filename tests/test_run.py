@@ -4,10 +4,10 @@ import random
 
 import pytest
 
-from finprobe.checker import grade
-from finprobe.run import problem_grid, run_problems
-from finprobe.skills import ALL_SKILLS, make_problem
-from finprobe.store import KEY_FIELDS, read_rows
+from Project.checker import grade
+from Project.run import problem_grid, run_problems
+from Project.skills import ALL_SKILLS, make_problem
+from Project.store import KEY_FIELDS, read_rows
 from tests.fakes import SIM_MODELS, FakeBackend
 
 LEVELS = [1, 3]
@@ -76,7 +76,7 @@ def test_checker_labels_every_fake_reply_consistently():
 
 
 def test_hf_backend_validates_precision_and_imports_without_torch():
-    from finprobe.backends import HFBackend
+    from Project.backends import HFBackend
     with pytest.raises(ValueError):
         HFBackend("x/y", "y", "8bit")
     assert HFBackend("x/y", "y", "4bit").model is None      # nothing is loaded until generate()

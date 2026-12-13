@@ -1,12 +1,12 @@
 """Terminal helper for the live demo.
 
-  python -m finprobe.demo --skill return_chain --level 1 --id 0
+  python -m Project.demo --skill return_chain --level 1 --id 0
         show a problem, its exact answer and the mistakes the checker recognises
-  python -m finprobe.demo --skill compound_interest --level 4 --interactive
+  python -m Project.demo --skill compound_interest --level 4 --interactive
         YOU answer, and the checker marks you
-  python -m finprobe.demo --skill loan_payment --level 2 --reply "Answer: 123.45"
+  python -m Project.demo --skill loan_payment --level 2 --reply "Answer: 123.45"
         grade any reply you pasted
-  python -m finprobe.demo --failures results/results.jsonl --skill compound_interest
+  python -m Project.demo --failures results/results.jsonl --skill compound_interest
         show real model failures from a results file
 """
 from __future__ import annotations

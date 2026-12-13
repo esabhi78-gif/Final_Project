@@ -1,8 +1,8 @@
 """The answer parser and grader must handle messy, realistic replies."""
 import pytest
 
-from finprobe.checker import grade, parse_answer
-from finprobe.skills import make_problem
+from Project.checker import grade, parse_answer
+from Project.skills import make_problem
 
 
 @pytest.mark.parametrize("reply, expected", [

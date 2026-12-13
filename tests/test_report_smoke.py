@@ -1,5 +1,5 @@
-from finprobe.report import build_html, load_df
-from finprobe.run import problem_grid, run_problems
+from Project.report import build_html, load_df
+from Project.run import problem_grid, run_problems
 from tests.fakes import SIM_MODELS, FakeBackend
 
 

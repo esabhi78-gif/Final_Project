@@ -8,7 +8,7 @@ from fractions import Fraction
 
 import pytest
 
-from finprobe.skills import (ALL_SKILLS, LEVELS, SUFFIX, TOL, make_problem, solve_chain,
+from Project.skills import (ALL_SKILLS, LEVELS, SUFFIX, TOL, make_problem, solve_chain,
                              solve_compound, solve_inflation, solve_loan_payment,
                              solve_profit_return)
 

@@ -1,6 +1,6 @@
 """Build a self-contained HTML dashboard from a results .jsonl file.
 
-    python -m finprobe.report --results results/results.jsonl --out results/dashboard.html
+    python -m Project.report --results results/results.jsonl --out results/dashboard.html
 Real results get no banner. Rows flagged simulated (test doubles only) get a warning banner.
 """
 from __future__ import annotations

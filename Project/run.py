@@ -1,6 +1,6 @@
 """Run one model at one precision on a grid of problems, saving every answer (resumable).
 
-    python -m finprobe.run --model Qwen/Qwen3.5-0.8B --name Qwen3.5-0.8B --precision 4bit \
+    python -m Project.run --model Qwen/Qwen3.5-0.8B --name Qwen3.5-0.8B --precision 4bit \
         --levels 1 3 5 --per-cell 1 --samples 3 --out results/results.jsonl
 
 Run it once per model and precision with identical settings. Safe to stop and restart.

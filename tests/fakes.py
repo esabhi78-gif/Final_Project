@@ -8,7 +8,7 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass, field
 
-from finprobe.skills import Problem
+from Project.skills import Problem
 
 PERCENT_SKILLS = {"profit_loss", "return_chain"}
 MONEY_FORMATS = ["Let me work it out step by step.\nAnswer: {v:.2f}",
@@ -65,7 +65,7 @@ SIM_MODELS = [SimModel("sim-small", "16bit", **_SMALL), SimModel("sim-small", "4
 
 
 class FakeBackend:
-    """Same interface as finprobe.backends.HFBackend, answering from a SimModel."""
+    """Same interface as Project.backends.HFBackend, answering from a SimModel."""
     simulated = True
 
     def __init__(self, problems, model=None):

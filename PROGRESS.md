@@ -12,7 +12,7 @@ Scoring: done = 1, partly = 0.5, not started = 0. This is a count of plan items,
 | 3 | Checker and automatic mistake labels | Done and tested on messy replies | 1 |
 | 4 | Resumable saving, one JSON line per answer | Done, resume-after-crash tested | 1 |
 | 5 | Loading 16-bit and 4-bit (NF4) models | `HFBackend` written, not run on a GPU | 0.5 |
-| 6 | Pilot with timing and memory | `finprobe.run` and notebook written, not run | 0.5 |
+| 6 | Pilot with timing and memory | `Project.run` and notebook written, not run | 0.5 |
 | 7 | Baseline: 4 models, 2 precisions | Not run | 0 |
 | 8 | Difficulty sweeps and breaking points | Report code done, no real data yet | 0.5 |
 | 9 | Accuracy tables, bootstrap intervals, 4-bit effect | Report code done | 1 |
@@ -32,10 +32,10 @@ real runs, MCTS, wording tests and failure-mode validation. Results-dependent it
 * Demo files removed: simulated results, simulated dashboard and the simulated runner are gone from the project.
 * The simulator now lives in `tests/fakes.py` as a test double only. It is used to test the run loop, resume
   logic and report without a GPU, and fake data always carries a warning banner.
-* New `finprobe/backends.py` (real Hugging Face runner) and `finprobe/run.py` (command-line runner that records
+* New `Project/backends.py` (real Hugging Face runner) and `Project/run.py` (command-line runner that records
   speed, memory, versions and settings). The notebook now just calls it, one process per model.
 * New tests: 45 pass (was 39). Added run-loop, crash-resume, batch-size-independence and report smoke tests.
-* `finprobe.demo --failures results.jsonl` shows real model failures for the live demo.
+* `Project.demo --failures results.jsonl` shows real model failures for the live demo.
 
 ## 3. Schedule to 25 December
 
@@ -60,4 +60,4 @@ real runs, MCTS, wording tests and failure-mode validation. Results-dependent it
 
 1. Request Llama 3.2 access on Hugging Face.
 2. Run the pilot on Qwen3.5-0.8B (16-bit and 4-bit) and keep the printed run statistics and any errors.
-3. Check that the replies parse: look at `finprobe.demo --failures` and the unparseable rate.
+3. Check that the replies parse: look at `Project.demo --failures` and the unparseable rate.
