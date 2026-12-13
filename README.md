@@ -1,4 +1,4 @@
-# FinProbe: finding where small language models fail at finance
+Finding where small language models fail at finance
 
 Generates everyday finance problems with exact answers, asks small models (16-bit and 4-bit) to solve them,
 checks every reply with ordinary code, and reports where each model breaks.
